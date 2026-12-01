@@ -10,6 +10,7 @@
 #include <QJsonArray>
 
 #include<iostream>
+#include "persondata.h"
 
 using namespace std;
 
@@ -19,6 +20,7 @@ class Person : public QObject
 
 private:
     QNetworkAccessManager *manager;
+    QVector<PersonData> personList;
 
 public:
     explicit Person(QObject *parent = nullptr);

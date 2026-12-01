@@ -23,17 +23,24 @@ void Person::getJsonData()
         }
 
         QByteArray response_data = reply->readAll();
-        //qDebug()<<"vastaus="<<response_data;
+       // qDebug()<<"vastaus="<<response_data;
         QJsonDocument jsond_doc=QJsonDocument::fromJson(response_data);
         QJsonArray json_array = jsond_doc.array();
 
-        qDebug()<<"Eka etunimi ja sukunimi";
-        qDebug()<<json_array.at(0)["firstname"].toString()
-                 <<json_array.at(0)["lastname"].toString();
+        for (const QJsonValue &value: json_array){
+            if(value.isObject()){
+                PersonData objP = PersonData::mapJson(value.toObject());
+                personList.append(objP);
+            }
+        }
 
+        for (const PersonData objPersonData: personList){
+            qDebug()<<objPersonData.id<<": "<<objPersonData.firstname
+                     <<": "<<objPersonData.lastname;
+        }
         reply->deleteLater();
 
-        QCoreApplication::quit();
+       QCoreApplication::quit();
     });
 
 }

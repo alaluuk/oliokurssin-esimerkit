@@ -15,6 +15,7 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core Network)
 add_executable(H6T2
   main.cpp
   person.h person.cpp
+  persondata.h persondata.cpp
 )
 target_link_libraries(H6T2 PRIVATE Qt${QT_VERSION_MAJOR}::Core Qt::Network)
 
