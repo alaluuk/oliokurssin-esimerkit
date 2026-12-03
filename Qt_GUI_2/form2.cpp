@@ -21,4 +21,5 @@ void Form2::setPName(const QString &newPName)
     emit nameChanged(pName);
     qDebug("TEST 1");
     this->close();
+
 }

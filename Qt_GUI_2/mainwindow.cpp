@@ -21,7 +21,7 @@ void MainWindow::btnOpenForm2Slot()
     Form2 *objForm2 = new Form2(companyName,this);
     connect(objForm2, &Form2::nameChanged, this, &MainWindow::showNewNameSlot);
     objForm2->setPName(personName);
-    objForm2->exec();
+    objForm2->show();
 }
 
 void MainWindow::showNewNameSlot(QString n)
