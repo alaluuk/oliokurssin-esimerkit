@@ -23,6 +23,9 @@ private:
 
 signals:
     void nameChanged(QString);
+
+private slots:
+    void btnSaveClickedSlot();
 };
 
 #endif // FORM2_H
