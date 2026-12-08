@@ -22,6 +22,7 @@ private:
     Ui::MainWindow *ui;
     QString companyName;
     QString personName;
+    Form2 *objForm2;
 private slots:
     void btnOpenForm2Slot();
     void showNewNameSlot(QString n);
