@@ -5,7 +5,7 @@ QtFrameworkin sisältämien luokkien rakennetta ei ole yleensä tarpeen kuvata s
 ```mermaid
 classDiagram
     class MainWindow {
-        - Mainwindow ui
+        - Ui::Mainwindow ui
         - QString companyname
         - QString personName
         - btnOpenForm2Slot() void
