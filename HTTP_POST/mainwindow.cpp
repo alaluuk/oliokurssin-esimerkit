@@ -43,6 +43,7 @@ void MainWindow::btnCalculateClickedSlot()
         QByteArray response_data=reply->readAll();
         QJsonDocument json_response_doc=QJsonDocument::fromJson(response_data);
         QJsonObject json_response_ojb=json_response_doc.object();
+         qDebug()<<json_response_ojb;
         int result=json_response_ojb["summa"].toInt();
         qDebug()<<result;
         QString str=QString::number(result);
