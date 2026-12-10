@@ -28,3 +28,8 @@ Car::Car()
     year=2026;
 }
 
+Car::~Car()
+{
+    cout<<"Car olio tuhottiin"<<endl;
+}
+

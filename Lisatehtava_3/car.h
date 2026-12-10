@@ -5,15 +5,17 @@
 using namespace std;
 class Car
 {
-private:
+protected:
     string make;
     string model;
     int year;
 public:
     Car(const string &ma, const string &mo, int ye);
     Car(const string &ma, const string &mo);
-    void display();
+    virtual void display();
     Car();
+
+    ~Car();
 
 };
 
